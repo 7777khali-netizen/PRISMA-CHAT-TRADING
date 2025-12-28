@@ -1,7 +1,7 @@
 import React from 'react';
-import { ControlPanel } from './components/ControlPanel';
-import { LiveAnalysis } from './components/LiveAnalysis';
-import { AnalysisHistory } from './components/AnalysisHistory';
+import { ControlPanel } from './ControlPanel';
+import { LiveAnalysis } from './LiveAnalysis';
+import { AnalysisHistory } from './AnalysisHistory';
 import { Bot, Github, Info } from 'lucide-react';
 
 function App() {
